@@ -1,0 +1,11 @@
+services:
+  fraud-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      MODEL_PATH: /app/artifacts/model.json
+      FEATURE_METADATA_PATH: /app/artifacts/features.json
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+    restart: unless-stopped
