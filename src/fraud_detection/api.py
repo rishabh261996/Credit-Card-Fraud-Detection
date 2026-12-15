@@ -19,7 +19,6 @@ class PredictionRequest(BaseModel):
     features: dict[str, float] = Field(
         ...,
         description="30 numeric features: Time, V1-V28 and Amount.",
-        examples=[{"Time": 0.0, "V1": -1.36, "Amount": 149.62}],
     )
 
 

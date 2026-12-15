@@ -67,21 +67,11 @@ python -m venv .venv
 source .venv/bin/activate
 
 pip install -r requirements.txt
+pip install -e .
 python -m fraud_detection.train --data data/creditcard.csv
 ```
 
 The training command saves the model and feature metadata under `artifacts/` and logs a run to local `mlruns/`.
-
-If your shell cannot find the package, set the source path before running:
-
-```bash
-# Windows PowerShell
-$env:PYTHONPATH = "src"
-# macOS / Linux
-export PYTHONPATH=src
-```
-
-Then run the training command again.
 
 ## 3. Start the API
 
